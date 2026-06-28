@@ -1,0 +1,1 @@
+export type TypeTransactionStatus = "success" | "failed" | "pending";

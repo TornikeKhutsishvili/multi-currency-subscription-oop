@@ -1,0 +1,23 @@
+{
+  "name": "multi-currency-subscription",
+  "version": "1.0.0",
+  "description": "Multi-Currency Subscription Revenue Aggregator",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "tsc": "tsc -w",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "Multi-Currency Subscription Revenue Aggregator"
+  ],
+  "author": "Tornike Khutsishvili",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.9.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.1.0"
+  }
+}
